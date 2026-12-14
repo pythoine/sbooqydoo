@@ -1,0 +1,27 @@
+{
+  "id": "sbooqydoo",
+  "name": "Sbooqydoo",
+  "description": "A focused bookmark inspection, cleanup and analysis utility.",
+  "component_kind": "extension",
+  "extensions": [
+    ".html",
+    ".htm",
+    ".csv"
+  ],
+  "portable_command": [
+    "main.py"
+  ],
+  "icon": "sbooqydoo/assets/sbooqydoo.png",
+  "version": "0.1.5",
+  "publisher": "brunonlinespace",
+  "repository": "https://github.com/pythoine/sbooqydoo",
+  "desktop_id": "io.github.brunonlinespace.sbooqydoo",
+  "tagline": "Friendly. Fast. Focused.",
+  "publisher_id": "brunonlinespace",
+  "capabilities": {
+    "routing": false,
+    "open": false,
+    "create": false
+  },
+  "appstream_id": "io.github.brunonlinespace.sbooqydoo"
+}

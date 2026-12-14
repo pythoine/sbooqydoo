@@ -1,0 +1,21 @@
+# Bookmark behavior
+
+- Raw input: browser-exported `.html`/`.htm` or CSV containing a supported URL column.
+- Drag-and-drop and file chooser are both supported.
+- Saved app report CSVs are recognized by their analysis headers and restored offline instead of being checked immediately.
+- Multiple saved CSV reports can be imported together, allowing `alive.csv` + `dead.csv` to reconstruct a split run.
+- **Re-analyse Saved Report(s)** is the explicit action that performs fresh checks later.
+- Only `http://` and `https://` URLs are eligible for checking.
+- Redirects are followed.
+- HTTP `< 400`: Preserved.
+- HTTP `>= 400`: Lost, grouped numerically in Bookmark Summary.
+- Timeout: Lost; appears after numeric HTTP groups and in Errors.
+- Request/OS error with errno: Lost and also appears in the errno-sorted Errors tree.
+- Request error without errno: Lost and appears as Generic Error.
+- Duplicate detection is by exact URL and does not remove or merge bookmark entries.
+- Domain is derived from every URL locally.
+- Organisation and Website Title are best-effort metadata from HTML pages; metadata extraction is capped and cannot fail the link check.
+- Imported reports retain Name, URL, Organisation, Domain, Website Title, Status, HTTP Code, Meaning, Final URL, Errno and Error data for later review.
+- Older reports without metadata columns remain importable; Domain is derived from URL and unavailable organisation/title values remain blank.
+- **Extract / Export Results…** can export checked subsets by Status, HTTP code/result, Errno/error type, Organisation, Domain or Duplicate status.
+- Right-click result/error rows expose copy and open-link actions where applicable.
